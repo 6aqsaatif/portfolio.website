@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Portfolio of Aqsa Atif — Projects, Apps, Experience, and Contact information">
+  <title>Projects & Contact — Aqsa Atif Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg:#e0e0e0;
+      --card:#ffffff;
+      --accent:linear-gradient(90deg,#1E3A8A 0%,#3B82F6 100%);
+      --accent-two:#1E40AF;
+      --muted:#4b5563;
+      --maxw:1000px;
+      --shadow:rgba(12,18,30,0.08);
+    }
+    *{box-sizing:border-box;}
+    body{margin:0;font-family:"Inter",system-ui,sans-serif;background:var(--bg);color:#07102a;}
+    header{background:var(--accent); padding:22px 20px; box-shadow:0 8px 20px rgba(12,18,30,0.06);}
+    .nav{max-width:var(--maxw);margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:white;}
+    .logo{width:44px;height:44px;border-radius:10px;background:rgba(255,255,255,0.2);display:grid;place-items:center;font-weight:700;color:white;}
+    nav a{color:white;text-decoration:none;font-weight:700;margin-left:12px;transition:color .25s;}
+    nav a:hover, nav a[aria-current="page"]{color:#FFD700;text-decoration:underline;}
+    .container{max-width:var(--maxw);margin:28px auto;padding:0 20px;display:grid;gap:18px;}
+    h1{margin:6px 0 0 0;font-family:"Montserrat";color:#1E3A8A;}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;align-items:start;}
+    .card{background:var(--card);border-radius:12px;padding:18px;box-shadow:0 10px 30px var(--shadow);transition:transform .3s ease,box-shadow .3s ease;}
+    .card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 18px 40px var(--shadow);outline:2px solid #3B82F6;}
+    .project-thumb{width:100%;height:140px;border-radius:8px;object-fit:cover;display:block;margin-bottom:8px;}
+    .thumb-container{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px;}
+    .thumb-container img{flex:1 1 calc(33% - 8px); height:120px; object-fit:cover; border-radius:6px;}
+    @media(max-width:900px){.grid{grid-template-columns:1fr;}}
+    @media(max-width:600px){.thumb-container img{flex:1 1 calc(50% - 8px);}}
+    @media(max-width:400px){.thumb-container img{flex:1 1 100%;}}
+    .small{font-size:13px;color:var(--muted);}
+    .contact-box{display:flex;flex-direction:column;gap:8px;}
+    .btn{background:var(--accent-two);color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700;display:inline-block;box-shadow:0 14px 30px rgba(28,50,122,0.12);transition:background .3s;}
+    .btn:hover{background:#2563EB;}
+    footer{text-align:center;color:var(--muted);margin:34px 0;}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="nav" role="navigation">
+    <a class="brand" href="aboutus.html"><span class="logo">AA</span><span style="font-weight:700">Aqsa Atif Portfolio</span></a>
+    <nav aria-label="Main navigation">
+      <a href="aboutus.html">About Me</a>
+      <a href="projects.html" aria-current="page">Projects & Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container" role="main">
+  <h1>Projects & Experience</h1>
+  <div class="grid" aria-live="polite">
+
+    <!-- Experience Cards -->
+    <article class="card" aria-labelledby="exp1">
+      <h3 id="exp1">Delegate at LGHS-MUN (Oct 2024)</h3>
+      <p class="small">Represented Jordan in the UN Women Committee. Drafted and debated resolutions on gender equality, policy reforms, and sustainable development. Delivered structured speeches and negotiated with delegates.</p>
+    </article>
+
+    <article class="card" aria-labelledby="exp2">
+      <h3 id="exp2">Participant — Kinnaird Business Fest (Oct 2024)</h3>
+      <p class="small">Engaged in business case studies and entrepreneurial competitions. Developed innovative solutions with teams and improved critical thinking, teamwork, and presentation skills.</p>
+    </article>
+
+    <article class="card" aria-labelledby="exp3">
+      <h3 id="exp3">Participant — TEDx Kinnaird (2024–2025)</h3>
+      <p class="small">Developed and executed marketing strategies, led and mentored a team, monitored brand consistency across channels.</p>
+    </article>
+
+    <article class="card" aria-labelledby="exp4">
+      <h3 id="exp4">President — Environmental Society (2022–2023)</h3>
+      <p class="small">Organized environmental awareness projects, workshops, campaigns, and green initiatives. Gained leadership and teamwork experience with social impact.</p>
+    </article>
+
+    <!-- Scratch Project -->
+    <article class="card" aria-labelledby="scratch">
+      <h3 id="scratch">Scratch Project — Environment & Cleanliness</h3>
+      <div class="thumb-container">
+        <img src="images/scratch1.jpg" alt="Scratch Screenshot 1" loading="lazy">
+        <img src="images/scratch2.jpg" alt="Scratch Screenshot 2" loading="lazy">
+        <img src="images/scratch3.jpg" alt="Scratch Screenshot 3" loading="lazy">
+      </div>
+      <p class="small">Created a Scratch game focused on Environment and Cleanliness. Players pick up litter and sort it into correct bins, promoting awareness of proper waste disposal. Learned interactive design, basic coding blocks, sprite animations, and positive messaging through programming.</p>
+    </article>
+
+    <!-- Calculator Project -->
+    <article class="card" aria-labelledby="calculator">
+      <h3 id="calculator">Calculator App</h3>
+      <div class="thumb-container">
+        <img src="images/calc1.jpg" alt="Calculator Screenshot 1" style="height:100px;" loading="lazy">
+        <img src="images/calc2.jpg" alt="Calculator Screenshot 2" style="height:100px;" loading="lazy">
+        <img src="images/calc3.jpg" alt="Calculator Screenshot 3" loading="lazy">
+      </div>
+      <p class="small">Developed a simple calculator app for basic arithmetic operations. Focused on clean interface and user-friendly functionality for quick calculations.</p>
+    </article>
+
+    <!-- Contact -->
+    <aside class="card contact-box" aria-labelledby="contact">
+      <h3 id="contact">Contact Me</h3>
+      <p class="small">Email: <strong>aqsaatif8877@gmail.com</strong></p>
+      <p class="small">Phone: <a href="tel:+923316741815"><strong>+92-331-6741815</strong></a></p>
+      <p class="small">Location: <strong>Lahore</strong></p>
+      <p class="small">Website: <strong>www.reallygreatsite.com</strong></p>
+      <a class="btn" href="mailto:aqsaatif8877@gmail.com">Send Email</a>
+    </aside>
+
+  </div>
+</main>
+
+<footer>
+  © 2025 Aqsa Atif Portfolio — Submitted for University Project
+</footer>
+
+</body>
+</html>
